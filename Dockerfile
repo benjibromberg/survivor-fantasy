@@ -1,6 +1,6 @@
 # Pinned by digest for reproducible, supply-chain-hardened builds.
 # Dependabot (docker) keeps this digest current. Re-pin: docker buildx imagetools inspect python:3.11-slim
-FROM python:3.15-slim@sha256:65a65fc7b30b06cb6df4930fd4650697cb23f4c2698ab81fc87e4b031bc36928
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 RUN apt-get update && apt-get install -y --no-install-recommends tzdata && rm -rf /var/lib/apt/lists/*
 
